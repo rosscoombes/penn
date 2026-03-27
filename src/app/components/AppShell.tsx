@@ -18,6 +18,7 @@ interface UserProfile {
 const agentLinks = [
   { href: '/agent', label: 'Chat', icon: '💬' },
   { href: '/agent/stores', label: 'My Stores', icon: '🏪' },
+  { href: '/agent/map', label: 'Map', icon: '🗺️' },
   { href: '/agent/visits', label: 'Visits', icon: '📋' },
   { href: '/agent/activity', label: 'Activity', icon: '📊' },
 ]

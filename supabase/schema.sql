@@ -40,7 +40,7 @@ CREATE TABLE profiles (
 CREATE TABLE companies (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
   name TEXT NOT NULL,
-  customer_number TEXT,                  -- P2R customer number
+  customer_number TEXT UNIQUE,            -- P2R customer number
   contact_first_name TEXT,
   contact_last_name TEXT,
   email TEXT,
